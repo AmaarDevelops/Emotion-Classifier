@@ -1,0 +1,132 @@
+/* Import the Inter font from Google Fonts */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 0.75rem; /* rounded-xl */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+    padding: 2rem; /* p-8 */
+    width: 100%;
+    max-width: 32rem; /* max-w-lg */
+}
+
+.title {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: 700; /* font-bold */
+    color: #1f2937; /* text-gray-800 */
+    text-align: center;
+    margin-bottom: 1.5rem; /* mb-6 */
+}
+
+.description {
+    color: #4b5563; /* text-gray-600 */
+    text-align: center;
+    margin-bottom: 1.5rem; /* mb-6 */
+}
+
+.input-section {
+    margin-bottom: 1.5rem; /* mb-6 */
+}
+
+.text-area {
+    width: 100%;
+    height: 8rem; /* h-32 */
+    padding: 1rem; /* p-4 */
+    color: #374151; /* text-gray-700 */
+    background-color: #f9fafb; /* bg-gray-50 */
+    border-radius: 0.5rem; /* rounded-lg */
+    border: 1px solid #d1d5db; /* border border-gray-300 */
+    outline: none; /* focus:outline-none */
+}
+
+.text-area:focus {
+    border-color: #3b82f6; /* focus:ring-2 focus:ring-blue-500 */
+    box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.predict-button {
+    width: 100%;
+    background-color: #2563eb; /* bg-blue-600 */
+    color: #ffffff; /* text-white */
+    font-weight: 500; /* font-medium */
+    padding: 0.75rem 0; /* py-3 */
+    border-radius: 0.5rem; /* rounded-lg */
+    transition-property: background-color;
+    transition-duration: 200ms;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+.predict-button:hover {
+    background-color: #1d4ed8; /* hover:bg-blue-700 */
+}
+
+.predict-button:focus {
+    box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.result-container {
+    margin-top: 2rem; /* mt-8 */
+    text-align: center;
+}
+
+.result-label {
+    font-size: 1.125rem; /* text-lg */
+    color: #1f2937; /* text-gray-800 */
+    font-weight: 500; /* font-medium */
+    margin-bottom: 0.5rem; /* mb-2 */
+}
+
+.predicted-emotion-text {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: 700; /* font-bold */
+    color: #2563eb; /* text-blue-600 */
+}
+
+.loading-spinner {
+    margin-top: 2rem; /* mt-8 */
+    text-align: center;
+}
+
+.spinner {
+    animation: spin 1s linear infinite;
+    height: 2rem; /* h-8 */
+    width: 2rem; /* w-8 */
+    color: #3b82f6; /* text-blue-500 */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.path, .path-arc {
+    stroke: currentColor;
+}
+
+.path {
+    opacity: 0.25;
+}
+
+.path-arc {
+    opacity: 0.75;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.hidden {
+    display: none;
+}
